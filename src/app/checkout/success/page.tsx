@@ -2,7 +2,6 @@ import prisma from "@/lib/prisma";
 import Link from "next/link";
 import { CheckCircle, Package, MapPin, Phone, ArrowRight } from "lucide-react";
 
-export const instant = false;
 
 export default async function SuccessPage({
   searchParams,

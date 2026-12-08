@@ -1,7 +1,6 @@
 import prisma from "@/lib/prisma";
 import AddToCartButton from "@/components/AddToCartButton";
 
-export const instant = false;
 
 export default async function ShopPage() {
   const products = await prisma.product.findMany({
