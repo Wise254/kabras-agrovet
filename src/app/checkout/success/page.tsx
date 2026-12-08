@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic';
+
 import prisma from "@/lib/prisma";
 import Link from "next/link";
 import { CheckCircle, Package, MapPin, Phone, ArrowRight } from "lucide-react";
