@@ -1,8 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  cacheComponents: false, // Changed to false to fix Cloudflare Edge error
-  partialPrefetching: true,
+  cacheComponents: false,
   typescript: {
     ignoreBuildErrors: true,
   },
