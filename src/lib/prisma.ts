@@ -3,7 +3,10 @@ import { PrismaPg } from '@prisma/adapter-pg'
 
 const prismaClientSingleton = () => {
   const connectionString = process.env.DATABASE_URL || ''
+  
+  // We pass the Neon connection string to the adapter
   const adapter = new PrismaPg({ connectionString })
+  
   return new PrismaClient({ adapter })
 }
 
