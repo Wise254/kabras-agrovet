@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
 import SmoothScroller from "@/components/SmoothScroller";
+import Header from "@/components/Header";
+import ChatWidget from "@/components/ChatWidget";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
@@ -15,8 +17,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body className={`${inter.variable} ${manrope.variable} antialiased`}>
-        <SmoothScroller>
-          {children}
+      <SmoothScroller>
+          <Header />
+          <main className="min-h-screen">
+            {children}
+          </main>
+          <ChatWidget />
         </SmoothScroller>
       </body>
     </html>
