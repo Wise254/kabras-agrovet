@@ -4,6 +4,7 @@ import "./globals.css";
 import SmoothScroller from "@/components/SmoothScroller";
 import Header from "@/components/Header";
 import ChatWidget from "@/components/ChatWidget";
+import Footer from "@/components/Footer";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             {children}
           </main>
           <ChatWidget />
+          <Footer /> 
         </SmoothScroller>
       </body>
     </html>

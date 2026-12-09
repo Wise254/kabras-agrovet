@@ -42,3 +42,9 @@ next-env.d.ts
 
 .open-next
 /src/generated/prisma
+
+# Cloudflare wrangler local state
+.wrangler/
+
+# Cloudflare wrangler local secrets
+.dev.vars

@@ -1,45 +1,27 @@
 @import "tailwindcss";
 
-:root {
-  --color-kabras-forest: #14532D;
-  --color-kabras-emerald: #16A34A;
-  --color-kabras-lime: #84CC16;
-  --color-kabras-white: #FFFFFF;
-  --color-kabras-cream: #F8FAF2;
-  --color-kabras-charcoal: #1F2937;
-  --color-kabras-earth: #8B5E3C;
+@theme {
+  --color-kabras-forest: #1a3d2b;
+  --color-kabras-emerald: #2d7a4f;
+  --color-kabras-cream: #f5f1e8;
+  --color-kabras-earth: #8b6f47;
+  --color-kabras-sun: #e8b84b;
 
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  /* Added — Header and homepage already reference these */
+  --color-kabras-lime: #a3e635;
+
+  /* Wire your next/font variables into Tailwind utilities */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-manrope), var(--font-inter), ui-sans-serif,
+    system-ui, sans-serif;
 }
 
-body {
-  background-color: var(--color-kabras-cream);
-  color: var(--color-kabras-charcoal);
-  font-family: var(--font-sans);
-  -webkit-font-smoothing: antialiased;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-kabras-cream text-gray-800 antialiased font-sans;
+  }
 }
-
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-heading);
-  color: var(--color-kabras-forest);
-  font-weight: 700;
-}
-
-.bg-kabras-forest { background-color: var(--color-kabras-forest); }
-.bg-kabras-emerald { background-color: var(--color-kabras-emerald); }
-.bg-kabras-lime { background-color: var(--color-kabras-lime); }
-.bg-kabras-cream { background-color: var(--color-kabras-cream); }
-.bg-kabras-charcoal { background-color: var(--color-kabras-charcoal); }
-.bg-kabras-earth { background-color: var(--color-kabras-earth); }
-
-.text-kabras-forest { color: var(--color-kabras-forest); }
-.text-kabras-emerald { color: var(--color-kabras-emerald); }
-.text-kabras-lime { color: var(--color-kabras-lime); }
-.text-kabras-cream { color: var(--color-kabras-cream); }
-.text-kabras-charcoal { color: var(--color-kabras-charcoal); }
-.text-kabras-earth { color: var(--color-kabras-earth); }
-
-.border-kabras-forest { border-color: var(--color-kabras-forest); }
-.border-kabras-emerald { border-color: var(--color-kabras-emerald); }
-.border-kabras-lime { border-color: var(--color-kabras-lime); }
